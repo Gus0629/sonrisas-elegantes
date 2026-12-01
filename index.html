@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonrisas Elegantes | Agenda tu cita</title>
+  <meta name="description" content="Clínica dental Sonrisas Elegantes. Agenda tu cita en menos de un minuto.">
+  <style>
+    :root {
+      --fondo: #faf8f5;
+      --texto: #1f2a2a;
+      --suave: #6b7573;
+      --linea: #d9d5ce;
+      --acento: #1f4e4a;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--fondo);
+      color: var(--texto);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+    }
+
+    header, footer { padding: 28px 24px; text-align: center; }
+
+    .marca {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.1rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+    }
+
+    section {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 56px 24px;
+    }
+
+    .dos-columnas {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    h1, h2, h3 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-weight: 400;
+      line-height: 1.2;
+    }
+
+    h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); margin-bottom: 20px; }
+    h2 { font-size: clamp(1.7rem, 3vw, 2.2rem); margin-bottom: 36px; text-align: center; }
+    h3 { font-size: 1.25rem; margin: 18px 0 6px; }
+
+    .suave, .servicio p { color: var(--suave); }
+    .suave { max-width: 36ch; }
+
+    img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      background: var(--linea);
+    }
+
+    .foto-principal { aspect-ratio: 4 / 5; max-height: 560px; }
+
+    .boton {
+      display: inline-block;
+      margin-top: 28px;
+      padding: 14px 32px;
+      background: var(--acento);
+      color: #fff;
+      text-decoration: none;
+      letter-spacing: 0.08em;
+    }
+
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 48px 32px;
+    }
+
+    .servicio img { aspect-ratio: 4 / 3; }
+    .servicio p { font-size: 0.95rem; }
+
+    form { display: grid; gap: 22px; }
+
+    label {
+      display: grid;
+      gap: 4px;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--suave);
+    }
+
+    input, select {
+      width: 100%;
+      height: 42px;
+      border: 0;
+      border-bottom: 1px solid var(--linea);
+      border-radius: 0;
+      background: transparent;
+      color: var(--texto);
+      font: inherit;
+      font-size: 1rem;
+      letter-spacing: normal;
+      text-transform: none;
+    }
+
+    input:focus, select:focus {
+      outline: none;
+      border-bottom: 2px solid var(--acento);
+    }
+
+    button {
+      margin-top: 8px;
+      padding: 16px;
+      border: 0;
+      background: var(--acento);
+      color: #fff;
+      font: inherit;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      transition: opacity 0.2s;
+    }
+
+    button:hover, .boton:hover { opacity: 0.88; }
+    button:focus-visible, .boton:focus-visible { outline: 2px solid var(--texto); outline-offset: 3px; }
+
+    .nota { font-size: 0.85rem; color: var(--suave); text-align: center; }
+
+    footer { font-size: 0.8rem; color: var(--suave); }
+
+    @media (max-width: 860px) {
+      .servicios { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 720px) {
+      section { padding: 40px 24px; }
+      .dos-columnas, .servicios { grid-template-columns: 1fr; gap: 40px; }
+      .foto-principal { aspect-ratio: 4 / 3; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="marca">Sonrisas Elegantes</div>
+  </header>
+
+  <main>
+    <section class="dos-columnas">
+      <div>
+        <h1>Tu sonrisa,<br>con elegancia.</h1>
+        <p class="suave">Atención dental cuidadosa y personalizada, desde una limpieza hasta un tratamiento completo.</p>
+        <a class="boton" href="#agendar">Agendar cita</a>
+      </div>
+      <img class="foto-principal" src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=1000&q=70&auto=format&fit=crop" alt="Consultorio dental luminoso" width="1000" height="1250">
+    </section>
+
+    <section aria-labelledby="titulo-servicios">
+      <h2 id="titulo-servicios">Nuestros servicios</h2>
+      <div class="servicios">
+        <article class="servicio">
+          <img src="https://images.unsplash.com/photo-1777446899714-c26de766dffd?w=640&q=70&auto=format&fit=crop" alt="Modelo dental con brackets" width="640" height="480" loading="lazy">
+          <h3>Ortodoncia</h3>
+          <p>Corregimos la posición de los dientes y la mordida con brackets o alineadores.</p>
+        </article>
+        <article class="servicio">
+          <img src="https://images.unsplash.com/photo-1606811971618-4486d14f3f99?w=640&q=70&auto=format&fit=crop" alt="Revisión de dientes y encías con espejo dental" width="640" height="480" loading="lazy">
+          <h3>Periodoncia</h3>
+          <p>Prevenimos y tratamos las enfermedades de las encías y del hueso que sostiene tus dientes.</p>
+        </article>
+        <article class="servicio">
+          <img src="https://images.unsplash.com/photo-1771442873038-dda05b6ca447?w=640&q=70&auto=format&fit=crop" alt="Mano con guante sosteniendo instrumental dental" width="640" height="480" loading="lazy">
+          <h3>Endodoncia</h3>
+          <p>Tratamos el nervio del diente para aliviar el dolor y conservar la pieza natural.</p>
+        </article>
+        <article class="servicio">
+          <img src="https://images.unsplash.com/photo-1593022356769-11f762e25ed9?w=640&q=70&auto=format&fit=crop" alt="Modelo de un implante dental entre dos dientes" width="640" height="480" loading="lazy">
+          <h3>Implantes dentales</h3>
+          <p>Reemplazamos dientes perdidos con una solución fija, estable y de aspecto natural.</p>
+        </article>
+        <article class="servicio">
+          <img src="https://images.unsplash.com/photo-1489278353717-f64c6ee8a4d2?w=640&q=70&auto=format&fit=crop" alt="Mujer sonriendo con dientes blancos" width="640" height="480" loading="lazy">
+          <h3>Estética dental</h3>
+          <p>Blanqueamiento y carillas para mejorar el color y la forma de tu sonrisa.</p>
+        </article>
+        <article class="servicio">
+          <img src="https://images.unsplash.com/photo-1662837625421-5fd8ed6131a0?w=640&q=70&auto=format&fit=crop" alt="Odontólogo atendiendo a una paciente" width="640" height="480" loading="lazy">
+          <h3>Odontología general</h3>
+          <p>Revisiones, limpiezas y empastes para cuidar tu salud bucal durante todo el año.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="agendar" class="dos-columnas">
+      <div>
+        <h2 style="text-align:left; margin-bottom:16px">Agenda tu cita</h2>
+        <p class="suave">Te toma menos de un minuto. Te confirmamos por WhatsApp.</p>
+      </div>
+
+    <form id="cita">
+      <label>Nombre
+        <input type="text" name="nombre" autocomplete="name" required>
+      </label>
+      <label>Teléfono
+        <input type="tel" name="telefono" autocomplete="tel" required>
+      </label>
+      <label>Fecha preferida
+        <input type="date" name="fecha" required>
+      </label>
+      <label>Horario
+        <select name="horario" required>
+          <option value="Por la mañana">Por la mañana</option>
+          <option value="Por la tarde">Por la tarde</option>
+        </select>
+      </label>
+      <button type="submit">Agendar cita</button>
+      <p class="nota">Se abrirá WhatsApp con tu solicitud lista para enviar.</p>
+    </form>
+    </section>
+  </main>
+
+  <footer>© <span id="anio"></span> Sonrisas Elegantes</footer>
+
+  <script>
+    // CAMBIA ESTE NÚMERO por el WhatsApp de la clínica:
+    // código de país + número, solo dígitos (ej. 52 para México, 57 para Colombia).
+    const WHATSAPP = "0000000000";
+
+    const form = document.getElementById("cita");
+
+    // No permitir fechas pasadas (se usa la fecha local del visitante).
+    const hoy = new Date();
+    const pad = n => String(n).padStart(2, "0");
+    form.fecha.min = `${hoy.getFullYear()}-${pad(hoy.getMonth() + 1)}-${pad(hoy.getDate())}`;
+    document.getElementById("anio").textContent = hoy.getFullYear();
+
+    form.addEventListener("submit", e => {
+      e.preventDefault();
+      const [anio, mes, dia] = form.fecha.value.split("-");
+      const mensaje =
+        `Hola, quiero agendar una cita en Sonrisas Elegantes.\n` +
+        `Nombre: ${form.nombre.value.trim()}\n` +
+        `Teléfono: ${form.telefono.value.trim()}\n` +
+        `Fecha preferida: ${dia}/${mes}/${anio}\n` +
+        `Horario: ${form.horario.value}`;
+      window.open(`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(mensaje)}`, "_blank", "noopener");
+    });
+  </script>
+</body>
+</html>
